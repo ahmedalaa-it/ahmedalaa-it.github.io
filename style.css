@@ -257,6 +257,14 @@ html[lang="ar"] .contact-facts dt{letter-spacing:0;font-size:.84rem}
 .why-item h3{font-size:1rem;font-weight:800;margin-block-end:3px}
 .why-item p{font-size:.92rem}
 
+/* inside the job */
+.day-grid{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.day-card{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:clamp(18px,2.2vw,24px);transition:border-color .2s,transform .2s}
+.day-card:hover{border-color:color-mix(in srgb,var(--accent) 40%,var(--line));transform:translateY(-2px)}
+.day-tag{display:inline-block;font-size:.72rem;font-weight:800;letter-spacing:.06em;color:var(--accent);background:color-mix(in srgb,var(--accent) 12%,transparent);border:1px solid color-mix(in srgb,var(--accent) 26%,var(--line));padding:3px 9px;border-radius:999px;margin-block-end:10px}
+.day-card h3{font-size:1.02rem;font-weight:800;margin-block-end:7px}
+.day-card p{font-size:.92rem;color:var(--body)}
+
 /* faq */
 .faq{display:grid;gap:10px;max-width:880px}
 .faq details{border:1px solid var(--line);border-radius:14px;background:var(--surface)}
@@ -280,7 +288,7 @@ html[lang="ar"] .contact-facts dt{letter-spacing:0;font-size:.84rem}
   .about-grid,.proj-erp,.proj-web,.contact{grid-template-columns:1fr}
   .about-photo{max-width:340px}
   .skills{grid-template-columns:1fr}
-  .sd-grid,.why-grid{grid-template-columns:1fr}
+  .sd-grid,.why-grid,.day-grid{grid-template-columns:1fr}
   .steps{grid-template-columns:1fr 1fr}
   .edu-grid{grid-template-columns:1fr 1fr}
   .svc-grid{grid-template-columns:1fr}
