@@ -1,7 +1,14 @@
 <!DOCTYPE html>
-<html lang="ar" dir="rtl">
+<html lang="en" dir="ltr">
 <head>
 <meta charset="utf-8">
+<script>
+(function(){var r=document.documentElement,l=null;try{l=localStorage.getItem('aa-lang')}catch(e){}
+var en = l !== 'ar';
+r.lang = en ? 'en' : 'ar';
+r.dir  = en ? 'ltr' : 'rtl';
+})();
+</script>
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex, nofollow">
 <title>أحمد علاء الدين | مهندس شبكات وحلول تقنية للمحلات والشركات</title>
@@ -36,8 +43,8 @@
 
     <div class="head-tools">
       <div class="seg" role="group" aria-label="Language / اللغة">
-        <button type="button" class="seg-btn is-on" data-lang="ar" aria-pressed="true">AR</button>
-        <button type="button" class="seg-btn" data-lang="en" aria-pressed="false">EN</button>
+        <button type="button" class="seg-btn" data-lang="ar" aria-pressed="false">AR</button>
+        <button type="button" class="seg-btn is-on" data-lang="en" aria-pressed="true">EN</button>
       </div>
       <button type="button" class="icon-btn" id="themeBtn" aria-label="الوضع الليلي" data-en-aria="Dark mode">
         <svg class="i-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.8A8.5 8.5 0 1 1 11.2 3a6.8 6.8 0 0 0 9.8 9.8Z"/></svg>
@@ -671,7 +678,7 @@
   var qLang = params.get('lang'), qTheme = params.get('theme');
   var theme = (qTheme === 'dark' || qTheme === 'light') ? qTheme
     : (storedTheme || (window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light'));
-  var lang = (qLang === 'en' || qLang === 'ar') ? qLang : (storedLang === 'en' ? 'en' : 'ar');
+  var lang = (qLang === 'en' || qLang === 'ar') ? qLang : (storedLang === 'ar' ? 'ar' : 'en');
   setTheme(theme);
   setLang(lang);
 
